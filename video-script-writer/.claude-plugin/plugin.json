@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "video-script-writer",
+  "displayName": "Video Script Writer",
+  "description": "Produktionsreife Skripte für animierte Erklär- und Werbevideos. 5-Phasen-Workflow vom Briefing bis zum fertigen, formatierten Skript-Dokument, mit drei Quality-Passes.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Luis Geißelhardt",
+    "url": "https://edelsteinstrategie.de"
+  },
+  "homepage": "https://edelsteinstrategie.de/skills/video-script-writer",
+  "license": "MIT"
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "edelstein-skills",
+  "owner": {
+    "name": "Luis Geißelhardt",
+    "url": "https://edelsteinstrategie.de"
+  },
+  "description": "Selbstgebaute Claude-Skills für Marken- und Content-Arbeit – kostenlos und out-of-the-box nutzbar.",
+  "plugins": [
+    {
+      "name": "brand-design-studio",
+      "source": "./brand-design-studio",
+      "description": "Extrahiert Markenrichtlinien aus PDF, Website, Bild oder Text und wendet sie auf jedes Output-Format an.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Luis Geißelhardt",
+        "url": "https://edelsteinstrategie.de"
+      }
+    },
+    {
+      "name": "video-script-writer",
+      "source": "./video-script-writer",
+      "description": "Produktionsreife Skripte für animierte Erklär- und Werbevideos über einen 5-Phasen-Workflow.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Luis Geißelhardt",
+        "url": "https://edelsteinstrategie.de"
+      }
+    },
+    {
+      "name": "brand-strategist",
+      "source": "./brand-strategist",
+      "description": "Strukturierte Markenstrategie von Brand Substance über Positionierung bis Messaging, Storytelling und Naming.",
+      "version": "0.9.0",
+      "author": {
+        "name": "Luis Geißelhardt",
+        "url": "https://edelsteinstrategie.de"
+      }
+    }
+  ]
+}

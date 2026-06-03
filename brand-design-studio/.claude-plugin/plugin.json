@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "brand-design-studio",
+  "displayName": "Brand Design Studio",
+  "description": "Extrahiert Markenrichtlinien aus PDF, Website, Bild oder Text, baut ein einheitliches Brand-Profil und wendet es auf jedes Output-Format an (Social, Decks, Dokumente, Web).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Luis Geißelhardt",
+    "url": "https://edelsteinstrategie.de"
+  },
+  "homepage": "https://edelsteinstrategie.de/skills/brand-design-studio",
+  "license": "MIT"
+}

@@ -1,0 +1,1048 @@
+[
+    {
+        "tags": {
+            "industry": "Automotive",
+            "business_type": "Auto Parts Supplier",
+            "video_style": "Explainer Video - Cartoon Style"
+        },
+        "brief": {
+            "Firmenname": "AutoTeile Express",
+            "Bearbeiter": "Markus Berger",
+            "E-Mail": "kontakt@autoteile-express.example",
+            "Thema": "Simplified Ordering and Pickup of Affordable Car Parts",
+            "Stil": "Cartoon",
+            "Länge": "30 Sekunden",
+            "Zielgruppe": [
+                "Autobesitzer, insbesondere Endkunden und Hobbymechaniker",
+                "Menschen ab 30 Jahren, die ihre Fahrzeuge selbst reparieren"
+            ],
+            "Ansprache": "Du",
+            "Unternehmen": "Ein Anbieter von Autoersatzteilen, der schnelle Lieferung, günstige Preise und einfachen Zugang über digitale Kanäle wie WhatsApp bietet.",
+            "Zielgruppenprobleme": [
+                "Hohe Kosten bei traditionellen Autoteilehändlern",
+                "Komplizierte und zeitaufwändige Beschaffung",
+                "Bedarf an schneller Verfügbarkeit von Ersatzteilen"
+            ],
+            "Lösungsansatz": [
+                "Bestellung bis 20 Uhr und Abholung ab 7 Uhr am nächsten Tag",
+                "24/7 Abholmöglichkeiten und 4 Millionen Ersatzteile",
+                "Niedrigere Preise durch Großhandel und keine zusätzlichen Betriebskosten"
+            ],
+            "Angebotsvorteile": [
+                "Markenqualität zu unschlagbar günstigen Preisen",
+                "Blitzschnelle Lieferung",
+                "Einfacher Bestellprozess per WhatsApp"
+            ],
+            "CTA": [
+                "Kontaktiere uns per WhatsApp oder Anruf und bestelle deine Ersatzteile noch heute!"
+            ],
+            "Konkurrenz": [
+                "Keine angegeben"
+            ],
+            "Stimmung": "Emotional, vertrauensvoll und direkt"
+        },
+        "script": {
+            "SCENE 1": {
+                "Description": "Ein Auto am Straßenrand mit offenem Motorraum, aus dem Rauch aufsteigt. Der Fahrer und ein Mechaniker sehen besorgt aus. Eine Mutter bemerkt, dass der Außenspiegel ihres Autos abgefahren ist.",
+                "Voiceover": "Es blinkt auf dem Armaturenbrett, und komische Geräusche kommen aus dem Motor. Dein Herz bleibt für einen Moment stehen."
+            },
+            "SCENE 2": {
+                "Description": "Ein Smartphone-Bildschirm zeigt die AutoTeile-Express-Website, wo ein Ersatzteil gesucht und gefunden wird.",
+                "Voiceover": "Doch deine Rettung ist nur einen Klick entfernt."
+            },
+            "SCENE 3": {
+                "Description": "Ein Mann öffnet WhatsApp und sendet die Fahrgestellnummer. Sofort erscheinen Preis und Verfügbarkeit des Ersatzteils.",
+                "Voiceover": "Bestelle ganz einfach per WhatsApp!"
+            },
+            "SCENE 4": {
+                "Description": "Schnelle Kamerafahrt durch das riesige AutoTeile-Express-Lager, in dem Ersatzteile verpackt und in ein Schließfach gelegt werden.",
+                "Voiceover": "Über 4 Millionen Ersatzteile – blitzschnell verfügbar und ab 7 Uhr am nächsten Tag abholbereit."
+            },
+            "SCENE 5": {
+                "Description": "Split-Screens zeigen Kunden, die ihre Ersatzteile abholen und sofort in ihre Autos einbauen.",
+                "Voiceover": "Für alle, die auf ihr Auto angewiesen sind und auch mal selbst die Ärmel hochkrempeln."
+            },
+            "SCENE 6": {
+                "Description": "Vergleichbare Preise und Konkurrenzangebote erscheinen, werden durchgestrichen, und die günstigeren Preise von AutoTeile Express werden hervorgehoben.",
+                "Voiceover": "Markenqualität zu unschlagbar günstigen Preisen."
+            },
+            "SCENE 7": {
+                "Description": "Eine glückliche Mutter fährt mit repariertem Auto davon. Das AutoTeile-Express-Logo und Kontaktdaten erscheinen.",
+                "Voiceover": "KFZ-Ersatzteile bei AutoTeile Express – heute bestellen, morgen abholen! Kontaktiere uns per WhatsApp!"
+            },
+            "ContactInfo": {
+                "Website": "www.autoteile-express.example",
+                "Email": "kontakt@autoteile-express.example",
+                "Phone": "+43 660 0000 000"
+            }
+        }
+    },
+    {
+        "tags": {
+            "industry": "Government/Public Sector",
+            "business_type": "Local Government",
+            "video_style": "Explainer Video"
+        },
+        "brief": {
+            "Firmenname": "Stadt Talheim",
+            "Bearbeiter": "Sandra Wagner, Innenstadtmanagerin",
+            "E-Mail": "innenstadt@stadt-talheim.example",
+            "Thema": "Funktion und Verfahrensweise zur Nutzung des TalheimMOBILs",
+            "Video-Stil": "Erklärvideo Basic - Cartoon",
+            "Länge": "90 Sekunden",
+            "Sprechertext": "180 Wörter",
+            "Zielgruppe": "Talheimer Bevölkerung von Jung bis Alt",
+            "Ansprache": "Informell ('Du')",
+            "Nutzung": "YouTube Kanal, eingebunden auf Webseite",
+            "Zielgruppenprobleme": [
+                "Vereinsamung bei jungen und älteren Menschen.",
+                "Wenig Zugang zu altersübergreifenden Gemeinschaftsprojekten außerhalb von Vereinen.",
+                "Erschwerter Zugang zu Gemeinschaftsprojekten wegen fehlender Infrastruktur oder Bekanntheit."
+            ],
+            "Lösungsansatz": "Das TalheimMOBIL, ein modular ausgestattetes Lastenrad + Anhänger, bietet mobilen Raum für Austausch und Bürgerprojekte.",
+            "Ziel des Videos": "Menschen sollen inspiriert werden, eigene Ideen umzusetzen und sich für die Nutzung des TalheimMOBILs bei der Stadt Talheim zu melden.",
+            "CTA": "Kontaktiere das Kontaktbüro Innenstadt und bespreche alles weitere.",
+            "Wettbewerbsumfeld": "Es gibt derzeit kein vergleichbares Konzept in der Region."
+        },
+        "script": {
+            "SCENE 1": {
+                "Description": "Ein älterer Herr sitzt am Fenster und blickt nachdenklich hinaus. Ein Mädchen schaut allein auf ihr Handy im Park. Beide wirken isoliert.",
+                "Voiceover": "In Talheim fühlen sich Menschen einsam – ob Jugendliche nach der Schule oder Senioren im Alltag.",
+                "Screenshot": "scene1_screenshot.png"
+            },
+            "SCENE 2": {
+                "Description": "Szene startet mit Übersicht der Karte von Talheim, um zu zeigen, wie weitläufig die Stadt ist. Szenenwechsel: Gemeinschaftszentrum mit 'Geschlossen'-Schild davor. Eine ältere Person steht niedergeschlagen davor.",
+                "Voiceover": "Austauschorte sind selten geworden, viele Räume verschwunden oder schwer erreichbar – oft fehlt auch die eigene Motivation."
+            },
+            "SCENE 3": {
+                "Description": "Das TalheimMOBIL fährt durch Talheim, vorbei an Wohnblocks und Parks. Menschen schauen interessiert zu, wie es hält. Die Stadtbahn fährt vorbei.",
+                "Voiceover": "Das TalheimMOBIL schafft Abhilfe – ein mobiler Treffpunkt, der direkt auf deinen Schulhof oder in deinen Stadtteil kommt.",
+                "Screenshot": "scene3_screenshot.png"
+            },
+            "CTA": {
+                "Text": "Hast du eine Idee? Kontaktiere einfach das Kontaktbüro Innenstadt und lass uns gemeinsam dein Projekt besprechen.",
+                "Contact": "talheimmobil@stadt-talheim.example"
+            }
+        }
+    },
+    {
+        "client": {
+            "name": "RetailFlow GmbH",
+            "contact_person": null,
+            "email": null
+        },
+        "project": {
+            "topic": "Dynamic Queue Management in Real-Time",
+            "video_style": "Explainer Video Pro",
+            "target_audience": [
+                "Decision makers in retail chains, such as branch managers, regional managers, technical project managers, IT managers, data analysts, and store planners",
+                "Airport operators",
+                "Facility managers",
+                "Center managers",
+                "Car rental decision-makers"
+            ],
+            "company_description": "RetailFlow GmbH, established over 20 years ago, is a leading system provider in retail analytics, offering advanced software and real-time analytics tools. Supporting over 1,000 brands in approximately 25,000 branches, RetailFlow enables efficient and future-proof store management by understanding customer behavior through real-time data.",
+            "tone": "Modern, serious, authentic, and smart",
+            "problems_addressed": [
+                "Long queues at checkout areas in supermarkets",
+                "Challenging queue management at service counters or check-in terminals in airports",
+                "Need for improved customer and staff satisfaction with minimal resource usage"
+            ],
+            "solutions_offered": [
+                "Real-time queue monitoring using 3D sensor technology with 99% accuracy",
+                "Queue length and wait time tracking with automatic alerts for staff",
+                "Integration with existing communication tools for seamless operation",
+                "Advanced analytics for informed staffing and operational decisions"
+            ],
+            "unique_selling_points": [
+                "Combination of historical and real-time data for accurate queue predictions",
+                "Integrated queue management solution with 3D sensors",
+                "Flexible integration with existing store communication tools",
+                "Automated data-driven alerts and staffing recommendations"
+            ],
+            "call_to_action": "Visit the website for more information and tailored solutions.",
+            "key_video_elements": [
+                "Illustrate the problem humorously with frustrated customers waiting in queues.",
+                "Transition to a showcase of the dynamic queue management system in action.",
+                "Demonstrate 3D sensor placement and real-time data usage for queue optimization.",
+                "Highlight seamless integration with store tools and automated alerts."
+            ],
+            "competitors": [
+                "Etablierte Anbieter von Sensor-basiertem Queue-Management"
+            ]
+        }
+    },
+    {
+        "company_name": "GlobalBrands SE",
+        "document_handler": "Thomas Berger",
+        "email": "t.berger@globalbrands.example",
+        "topic": "Explanation of the Global Trade Marketing (GTM) Platform for downloading global brand concepts for over 150 markets.",
+        "video_style": "Explainer Video Basic - Flat",
+        "target_audience": "Worldwide distribution partners in over 150 countries, content to be in English.",
+        "company_description": "Focuses specifically on the Global Trade Marketing department rather than the entire company.",
+        "tone_of_address": "Informal ('you')",
+        "audience_problem": [
+            "Understanding the functions of the GTM Platform.",
+            "Clarifying use cases like finding assets for a campaign to save time, money, and manpower."
+        ],
+        "solution": [
+            "Using the GTM Platform with features like news feed, tile overview, downloading concepts, and wishlist functionality."
+        ],
+        "unique_features": [
+            "Saves budget, time, and resources.",
+            "Offers globally approved concepts ready for use.",
+            "Supports ongoing development based on feedback."
+        ],
+        "call_to_action": [
+            "Spend 10 minutes exploring the GTM Platform.",
+            "Download relevant concepts for specific markets."
+        ],
+        "key_information": [
+            "Features: News Feed, Tile and Channel Overview, Concepts and Download Functionality.",
+            "Wishlist: Allows users to generate download links for external partners.",
+            "Feedback-driven: Platform evolves based on user suggestions."
+        ],
+        "optional_features": [
+            "Produktlinien-Erweiterungskonzepte."
+        ],
+        "competitors": "No competitors to highlight.",
+        "story_ideas": [
+            "Explain the problem and showcase the GTM Platform as the solution.",
+            "Highlight key features like wishlist and personalization options."
+        ],
+        "desired_tone": "Helpful and slightly humorous, emphasizing simplicity and the time-saving aspects of the platform."
+    },
+    {
+        "tags": {
+            "industry": "Construction/Renovation",
+            "business_type": "Bathroom Renovation and Heating Services",
+            "video_style": "Explainer Video"
+        },
+        "brief": {
+            "Firmenname": "BadWerk AG",
+            "Bearbeiter": "Robert Albrecht",
+            "E-Mail": "info@badwerk.example",
+            "Thema": "Badezimmer-Umbau und umfassende Heizung, Sanitär, und Fliesenarbeiten",
+            "Stil": "Cartoon",
+            "Länge": "60 Sekunden",
+            "Zielgruppe": [
+                "Personen mit Eigentumswohnungen / Häusern",
+                "Verwaltungen",
+                "Architekten"
+            ],
+            "Ansprache": "Sie",
+            "Unternehmen": "Spezialisiert auf umfassende Badezimmer-Umbauten sowie Heizung, Sanitär und Fliesenarbeiten mit 15 Jahren Erfahrung.",
+            "Zielgruppenprobleme": [
+                "Fehlende zentrale Ansprechperson",
+                "Hoher Stress bei der Koordination mehrerer Gewerke",
+                "Lange Durchlaufzeiten bei Renovierungen"
+            ],
+            "Lösungsansatz": [
+                "Eine zentrale Ansprechperson, die alle relevanten Arbeiten koordiniert und nahtlos umsetzt."
+            ],
+            "Angebotsvorteile": [
+                "Kombination aus Heizung, Sanitär und Fliesenarbeiten",
+                "Erfahrung und Innovation in der Branche",
+                "Komplettlösungen inklusive Planung und Designberatung"
+            ],
+            "CTA": [
+                "Kontaktieren Sie uns jetzt für ein Angebot",
+                "Entdecken Sie unseren All-Inclusive-Service"
+            ],
+            "Zentrale Informationen": [
+                "15 Jahre Erfahrung in der Branche",
+                "Badsanierungen inklusive kompletter Planung und Koordination",
+                "Zusätzliche Leistungen wie Wärmepumpen und Küchenböden"
+            ],
+            "Konkurrenz": [
+                "Regionale Bad- und Sanitäranbieter"
+            ],
+            "Stimmung": "Aufregend, fröhlich"
+        },
+        "script": {
+            "SCENE 1": {
+                "Description": "Ein Kunde betritt ein veraltetes Badezimmer und seufzt. Der Raum verwandelt sich in ein modernes, stilvolles Bad.",
+                "Voiceover": "Träumen Sie von einem Badezimmer, das mehr als nur eine Nasszelle ist? Bei BadWerk wird Ihre Vision zur Realität!"
+            },
+            "SCENE 2": {
+                "Description": "Ein veraltetes Badezimmer wird gezeigt. Der Kunde wirkt frustriert und sieht sich ein modernes Design vor seinem inneren Auge vor.",
+                "Voiceover": "Ein veraltetes Badezimmer trübt den Alltag. Warum sich mit irgendeinem Bad zufriedengeben, wenn Sie Ihr Traumbad haben können?"
+            },
+            "SCENE 3": {
+                "Description": "Ein BadWerk-Berater zeigt dem Kunden Designoptionen auf einem Tablet, während sie gemeinsam planen.",
+                "Voiceover": "Mit BadWerk haben Sie eine Ansprechperson. Von Planung bis Umsetzung: Wir bieten eine Komplettlösung, bei der alles perfekt aufeinander abgestimmt ist!"
+            },
+            "SCENE 4": {
+                "Description": "BadWerk-Mitarbeiter verlegen Fliesen und installieren eine Dusche. Das Firmenlogo ist auf ihren Uniformen sichtbar.",
+                "Voiceover": "Seit 15 Jahren steht BadWerk für Qualität und Innovation in Heizung, Sanitär und Fliesenarbeiten."
+            },
+            "SCENE 5": {
+                "Description": "Ein Kunde versucht vergeblich, eine Renovierung selbst zu koordinieren und wirkt gestresst.",
+                "Voiceover": "Eine Badsanierung erfordert oft viele Termine und Abstimmungen. Mit uns sparen Sie Zeit und Nerven."
+            },
+            "SCENE 6": {
+                "Description": "BadWerk koordiniert Elektriker, Maler und andere Gewerke. Ein Mitarbeiter steht in der Mitte und dirigiert wie ein Orchesterleiter.",
+                "Voiceover": "Ob Teilsanierung oder komplette Renovierung – wir planen, koordinieren und gestalten."
+            },
+            "SCENE 7": {
+                "Description": "Das frisch renovierte Badezimmer wird gezeigt. Der Kunde lächelt zufrieden, während Kontaktinformationen eingeblendet werden.",
+                "Voiceover": "Kontaktieren Sie BadWerk für Ihr individuelles Angebot und erleben Sie unseren All-Inclusive-Service."
+            }
+        }
+    },
+    {
+        "company_name": "FensterProfi GmbH",
+        "contact_person": "Jens Hofmann",
+        "email": "kontakt@foerderprofi.example",
+        "topic": "Förderservice Erklärung für Fenster und Türen Renovierung",
+        "video_style": "Basic Cartoon",
+        "target_audience": "Private homeowners renovating houses/apartments.",
+        "company_description": "FörderProfi simplifies access to government subsidies for renovations.",
+        "audience_tone": "Formal (Sie)",
+        "problem": "Complex bureaucracy in obtaining government subsidies for renovations.",
+        "solution": "Simplified subsidy application process handled entirely by FörderProfi.",
+        "unique_selling_points": [
+            "No paperwork for the client.",
+            "Ensures maximum subsidies are obtained.",
+            "No on-site appointment required."
+        ],
+        "call_to_action": "Submit subsidy application via foerderprofi.example.",
+        "key_information": [
+            "Problem description",
+            "Step-by-step subsidy process explained: Check subsidies -> Hire contractor -> Submit application -> FörderProfi handles the rest -> Receive funds.",
+            "Highlight ease of process and benefits."
+        ],
+        "competitors": [
+            "Vergleichbare Förderportale"
+        ],
+        "story_idea": "A family planning renovations learns about FörderProfi, simplifying their subsidy process with a structured workflow.",
+        "tone": "Cheerful and lighthearted."
+    },
+    {
+        "tags": {
+            "industry": "Sports/Events",
+            "business_type": "Golf Travel Organizer",
+            "video_style": "Explainer Video"
+        },
+        "brief": {
+            "Firmenname": "GolfTour GmbH",
+            "Bearbeiter": "Hannes Wagner, Anna Weber",
+            "E-Mail": "info@golftour.example",
+            "Thema": "TeamCup – Eine Frage der Ehre, eines der größten Amateur-Golfturniere Europas",
+            "Stil": "Cartoon",
+            "Länge": "60 Sekunden",
+            "Zielgruppe": [
+                "Golfer, die von traditionellen Turnieren gelangweilt sind",
+                "Jüngere Golfer, die gesellige Events suchen"
+            ],
+            "Ansprache": "Du",
+            "Unternehmen": "Golfreiseveranstalter mit internationaler Erfahrung, spezialisiert auf ProAms und Amateur-Golfturniere.",
+            "Zielgruppenprobleme": [
+                "Golfturniere sind oft eintönig und verlaufen nach einem starren Schema.",
+                "Das einzigartige Turnierformat könnte missverstanden werden."
+            ],
+            "Lösungsansatz": "Das Konzept, der Anmeldeprozess und der Ablauf des Turniers werden einfach erklärt.",
+            "Angebotsvorteile": [
+                "Einzigartiges Team-Matchplay Format im Ryder-Cup-Stil",
+                "Attraktive Teilnahmegebühr von 144 Euro",
+                "Geselliges Event mit Teams aus ganz Europa",
+                "Charity-Aspekt: Preise für Jugendarbeit in Golfclubs"
+            ],
+            "CTA": "Voranmeldung ausfüllen",
+            "Zentrale Informationen": [
+                "Team mit 8 Spielern im Ryder-Cup-Format (4 Einzel- und 2 Bestball-Matches pro Tag)",
+                "Anmeldegebühr: 144 €",
+                "Anmeldeprozess: 5-tägiges Buchungsfenster, Plätze werden verlost",
+                "Side Events und gemeinsames Feiern"
+            ],
+            "Stimmung": "Spaß"
+        },
+        "script": {
+            "SCENE 1": {
+                "Description": "Ein Golfer spielt bei einem typischen Turnier. Alles ist grau und monoton. Er schaut frustriert auf die Uhr.",
+                "Voiceover": "Bist du es leid, immer wieder dieselben, eintönigen Golfturniere im Stableford-Modus zu spielen?"
+            },
+            "SCENE 2": {
+                "Description": "Lebhafte Darstellung des TeamCup-Events. Teams treten begeistert im Ryder-Cup-Stil gegeneinander an.",
+                "Voiceover": "Willkommen beim 'TeamCup - Eine Frage der Ehre', einem der größten Golfturniere Europas für Amateure im einmaligen Team-Matchplay Format!"
+            },
+            "SCENE 3": {
+                "Description": "Zwei Teams stehen sich gegenüber, Einzel- und Bestball-Matches werden grafisch dargestellt.",
+                "Voiceover": "Beim TeamCup tritt dein Team aus 8 Spielern in Einzel- und Bestball-Matches gegen andere europäische Teams an."
+            },
+            "SCENE 4": {
+                "Description": "Ein Golfer stellt sein Team zusammen, sie spielen und feiern auf traumhaften Golfplätzen.",
+                "Voiceover": "Stell dein Team aus 8 Spielern zusammen, meldet euch an und erlebt drei Golftage voller spannender Matches und unvergesslicher Partyabende."
+            },
+            "SCENE 5": {
+                "Description": "Ein Countdown für das 5-tägige Buchungsfenster erscheint, Teilnehmer melden sich schnell an.",
+                "Voiceover": "Aber Achtung – es gibt nur ein kurzes Buchungsfenster und die begrenzten Teamplätze werden wegen der hohen Nachfrage verlost."
+            },
+            "SCENE 6": {
+                "Description": "Teilnahmegebühr von 144 Euro wird hervorgehoben. Szenen von feiernden Golfern und Preisvergabe für Kinder werden gezeigt.",
+                "Voiceover": "Und das Beste: Mit 144 Euro pro Person seid ihr dabei – inklusive 3 Greenfees, Startgeschenke und einer Siegerehrung mit Preisen für die Jugendarbeit im Golfsport."
+            },
+            "SCENE 7": {
+                "Description": "Das Logo des TeamCup erscheint, ein 'Jetzt voranmelden'-Button blinkt.",
+                "Voiceover": "TeamCup - Eine Frage der Ehre – mehr als ein Turnier. Melde dich jetzt an und sichere deinem Team die Chance auf dieses einmalige Erlebnis!"
+            }
+        }
+    },
+    {
+        "company_name": "FensterProfi GmbH",
+        "contact_person": "Jens Hofmann",
+        "email": "kontakt@foerderprofi.example",
+        "topic": "Förderservice Erklärung für Fenster und Türen Renovierung",
+        "video_style": "Basic Cartoon",
+        "target_audience": "Private homeowners renovating houses/apartments.",
+        "company_description": "FörderProfi simplifies access to government subsidies for renovations.",
+        "audience_tone": "Formal (Sie)",
+        "problem": "Complex bureaucracy in obtaining government subsidies for renovations.",
+        "solution": "Simplified subsidy application process handled entirely by FörderProfi.",
+        "unique_selling_points": [
+            "No paperwork for the client.",
+            "Ensures maximum subsidies are obtained.",
+            "No on-site appointment required."
+        ],
+        "call_to_action": "Submit subsidy application via foerderprofi.example.",
+        "key_information": [
+            "Problem description",
+            "Step-by-step subsidy process explained: Check subsidies -> Hire contractor -> Submit application -> FörderProfi handles the rest -> Receive funds.",
+            "Highlight ease of process and benefits."
+        ],
+        "competitors": [
+            "Vergleichbare Förderportale"
+        ],
+        "story_idea": "A family planning renovations learns about FörderProfi, simplifying their subsidy process with a structured workflow.",
+        "tone": "Cheerful and lighthearted."
+    },
+    {
+        "company_name": "StrasseTech AG",
+        "document_handler": "Robert Pfister",
+        "email": "r.pfister@strassetech.example",
+        "topic": "Strassenunterhalt = GUT UNTERHALTEN - GUT SANIERT - GUT INVESTIERT!",
+        "video_style": "Erklärvideo Basic - Cartoon",
+        "target_audience": [
+            "Public clients (federal, cantonal, cities, municipalities)",
+            "Road construction companies"
+        ],
+        "about_company": "Founded over 50 years ago, StrasseTech AG specializes in road maintenance and road construction materials. Key focus on infrastructure durability and sustainability with in-house production of materials under the DURAREP label.",
+        "addressing_audience": "Direct, honest communication with customers (specific form undecided).",
+        "target_audience_problems": [
+            "Need for repair and continuous road maintenance to extend service life.",
+            "Sustainability of financial investments through extended road lifespan.",
+            "Reduction of CO2 emissions through maintenance over total renovation."
+        ],
+        "solution": [
+            "On-site assessment of road conditions.",
+            "Consultation to set desired goals and requirements.",
+            "Definition and proposal of specific road maintenance measures."
+        ],
+        "unique_selling_points": [
+            "Experience and partnerships for project-specific maintenance measures.",
+            "Comprehensive solutions including road surfaces, edge finishes, joint sealing, and weed control.",
+            "Coordination of required subcontractors for professional road maintenance."
+        ],
+        "call_to_action": [
+            "Engage with us for a consultation and on-site evaluation.",
+            "Visit the website for more information."
+        ],
+        "key_information": [
+            "Road maintenance is an investment in longer infrastructure lifespan.",
+            "StrasseTech produces and supplies road construction materials under the DURAREP label.",
+            "Road maintenance requires trust, based on experience and tailored measures."
+        ],
+        "competitors": [
+            "Etablierte regionale Strassenbauunternehmen"
+        ],
+        "story_idea": "A cartoon-style video showcasing a problematic road and how StrasseTech's expertise improves its condition, emphasizing trust and sustainability.",
+        "tone": "Direct, open, competent, uncomplicated, at eye level."
+    },
+    {
+        "tags": {
+            "industry": "Business Coaching",
+            "business_type": "Leadership Training",
+            "video_style": "Explainer Video"
+        },
+        "brief": {
+            "Firmenname": "LeadCoaching",
+            "Bearbeiter": "Christian Lehmann",
+            "E-Mail": "kontakt@leadcoaching.example",
+            "Thema": "Erklärvideo: Führungskräfte-Trainings",
+            "Stil": "Flat",
+            "Länge": "60 Sekunden",
+            "Zielgruppe": [
+                "Geschäftsführer",
+                "Personalabteilungen (falls vorhanden)"
+            ],
+            "Ansprache": "Sie",
+            "Unternehmen": "Spezialisiert auf praxisorientierte Führungskräfte-Trainings mit einem jährlichen Abo-Modell.",
+            "Zielgruppenprobleme": [
+                "Führungskräfte stehen unter Alltagsstress und haben wenig Zeit für ihr Team.",
+                "Das führt zu Unzufriedenheit der Mitarbeitenden und negativen Bewertungen."
+            ],
+            "Lösungsansatz": [
+                "Kontinuierliche Führungskräfte-Trainings fördern Selbstmanagement und effektive Teamführung."
+            ],
+            "Angebotsvorteile": [
+                "Praxisnahe und kontinuierliche Trainings verbessern Führungsverhalten.",
+                "Steigerung der Mitarbeiterzufriedenheit und Förderung eines positiven Betriebsklimas."
+            ],
+            "CTA": "Einen Termin für ein unverbindliches Erstgespräch buchen",
+            "Zentrale Informationen": [
+                "Christian Lehmann ist Experte für Führungskräfte-Trainings.",
+                "Themen: weniger Probleme in der Mitarbeiterführung, positives Betriebsklima, stabiles Unternehmenswachstum.",
+                "Führungskräfte-Training: Basis Trainings-Programm für den Mittelstand.",
+                "Führungskräfte-Entwicklung: Kontinuierliches Entwicklungs-Programm für den Mittelstand."
+            ],
+            "Konkurrenz": [
+                "Führungskräfte-Trainer in der Region"
+            ],
+            "Stimmung": "Professionell, nachdenklich, positiv"
+        },
+        "script": {
+            "SCENE 1": {
+                "Description": "Ein Geschäftsführer sitzt an seinem Schreibtisch, auf dem sich Kündigungen stapeln. Mitarbeiter draußen wirken frustriert.",
+                "Voiceover": "Sie verlieren talentierte Arbeitskräfte? Das Betriebsklima könnte besser sein?"
+            },
+            "SCENE 2": {
+                "Description": "Ein Mitarbeiter stellt eine Frage, doch der gestresste Vorgesetzte winkt genervt ab. Der Mitarbeiter geht enttäuscht weg.",
+                "Voiceover": "Mangelnde Mitarbeiterführung ist einer der Hauptgründe!"
+            },
+            "SCENE 3": {
+                "Description": "Der Vorgesetzte ist gestresst. Verantwortungen werden als 'Monster' dargestellt, die ihn umkreisen und auslachen.",
+                "Voiceover": "Denn Führungskräfte sind im Alltagsstress häufig überfordert."
+            },
+            "SCENE 4": {
+                "Description": "Hinter den 'Monstern' steht eine unscheinbare 'Mitarbeiterführung', die nicht zu Wort kommt.",
+                "Voiceover": "Ihre Führungskräfte brauchen Unterstützung, wenn sie erfolgreich Mitarbeiter leiten sollen."
+            },
+            "SCENE 5": {
+                "Description": "Christian Lehmann erscheint, stellt sich vor, und bringt Hoffnung ins Büro. Die 'Monster' halten überrascht inne.",
+                "Voiceover": "Mein Name ist Christian Lehmann und als ehemaliger Personalleiter kenne ich Ihre Probleme nur zu gut."
+            },
+            "SCENE 6": {
+                "Description": "Christian hält einen Workshop mit Führungskräften und erklärt Themen am Whiteboard. Slogan: 'Führungskräfte-Trainings für den Mittelstand'.",
+                "Voiceover": "Seit über 10 Jahren arbeite ich als Business- und Führungskräfte-Coach - denn jeder Mitarbeiter verdient eine gute Führungskraft."
+            },
+            "SCENE 7": {
+                "Description": "Die Module des Trainingsprogramms fliegen nacheinander ins Bild und werden erläutert.",
+                "Voiceover": "Ob mit meinem modularen Führungskräfte-Training …"
+            },
+            "SCENE 8": {
+                "Description": "Die Elemente der Führungskräfte-Entwicklung fliegen ins Bild. Fotos werden eingeblendet.",
+                "Voiceover": "… oder der kontinuierlichen, ganzjährigen Führungskräfte-Entwicklung."
+            },
+            "SCENE 9": {
+                "Description": "Ein animierter Prozess wird gezeigt, der Mitarbeiterbindung und Performance steigert.",
+                "Voiceover": "Alle meine Angebote folgen meinem zielorientierten 'Prozess für starke Führungskräfte und zufriedene Mitarbeiter'."
+            },
+            "SCENE 10": {
+                "Description": "Der Vorgesetzte sieht zufrieden aus, die 'Monster' verschwinden. Mitarbeiter kommen mit einem Anliegen und werden positiv empfangen.",
+                "Voiceover": "Verlieren Sie nicht Ihre besten Leute, weil Ihre Führungskräfte überfordert sind."
+            },
+            "SCENE 11": {
+                "Description": "Christian hilft dem Vorgesetzten, die Mitarbeiterführung zu stärken. Ein positiver Austausch findet statt.",
+                "Voiceover": "Sondern stärken Sie die Verbindung zwischen Mitarbeitern – und engagierten Führungskräften, die Verantwortung übernehmen und proaktiv Veränderungen angehen."
+            },
+            "SCENE 12": {
+                "Description": "Christian steht mit einem lächelnden Vorgesetzten. Kontaktdaten und ein 'Beratungsgespräch buchen'-Button erscheinen.",
+                "Voiceover": "Buchen Sie jetzt ein unverbindliches Beratungsgespräch."
+            }
+        }
+    },
+    {
+        "tags": {
+            "industry": "Recruitment",
+            "business_type": "Recruitment Services",
+            "video_style": "Explainer Video - Cartoon Style"
+        },
+        "brief": {
+            "Firmenname": "RecruitPro",
+            "Bearbeiter": "Christoph Brunner",
+            "E-Mail": "kontakt@recruitpro.example",
+            "Thema": "Recruitment Services for SMEs",
+            "Stil": "Cartoon",
+            "Länge": "60 Sekunden",
+            "Zielgruppe": [
+                "KMUs, alle Branchen"
+            ],
+            "Ansprache": "Du",
+            "Unternehmen": "Ein agiles, kundenorientiertes Unternehmen, das den gesamten Rekrutierungsprozess für KMUs zu erschwinglichen Preisen übernimmt.",
+            "Zielgruppenprobleme": [
+                "Fehlendes internes HR bei KMUs",
+                "Zeit- und Arbeitsaufwand für die Rekrutierung",
+                "Hohe Kosten und begrenzte Möglichkeiten bei der Nutzung von Headhuntern"
+            ],
+            "Lösungsansatz": [
+                "Kompletter Rekrutierungsprozess: Stellenausschreibung, Vorselektion, Interviews",
+                "Flexibles Abo-Modell für erschwingliche und skalierbare Dienstleistungen",
+                "Professionelle Tools und breites Netzwerk"
+            ],
+            "Angebotsvorteile": [
+                "All-in-One-Angebot für Rekrutierung",
+                "Flexibles Abo-Modell für individuelle Anpassung",
+                "Professionelle Dienstleistungen und Effizienzsteigerung"
+            ],
+            "CTA": [
+                "Besuche unsere Website und stell dein individuelles Abo zusammen!"
+            ],
+            "Konkurrenz": [
+                "Headhunter-Dienste"
+            ],
+            "Stimmung": "Locker und vertrauensvoll, mit einer professionellen und lösungsorientierten Note"
+        },
+        "script": {
+            "SCENE 1": {
+                "Description": "Ein hektisches Büro mit überfülltem Schreibtisch, der Geschäftsführer versucht verzweifelt, den Bewerbungsprozess zu managen, während die Zeit abläuft.",
+                "Voiceover": "Fachkräftemangel? Keine HR-Abteilung? In diesen Zeiten kann einem echt der Spaß an der Mitarbeitersuche vergehen!"
+            },
+            "SCENE 2": {
+                "Description": "Ein Geschäftsführer sieht schockiert auf eine riesige Rechnung von Headhuntern, während andere Mitarbeiter warten, um wichtige Aufgaben zu besprechen.",
+                "Voiceover": "Teure Headhunter oder alles selbst machen? Beides nicht ideal, oder?"
+            },
+            "SCENE 3": {
+                "Description": "Das RecruitPro-Logo erscheint, gefolgt von Splitscreens, die den Rekrutierungsprozess zeigen: Stellenausschreibung, Vorselektion und Interviews.",
+                "Voiceover": "Hier kommt RecruitPro ins Spiel! Wir übernehmen den gesamten Rekrutierungsprozess für dich – effizient und professionell."
+            },
+            "SCENE 4": {
+                "Description": "Ein animiertes Diagramm zeigt das flexible Abo-Modell und die enthaltenen Dienstleistungen: Auftragsklärung, Stellenausschreibung, Vorselektion, Video-Interviews.",
+                "Voiceover": "Mit unserem einzigartigen 'HR im Abo'-Modell bezahlst du nur für das, was du wirklich brauchst."
+            },
+            "SCENE 5": {
+                "Description": "Ein Unternehmer lehnt sich entspannt zurück, während das RecruitPro-Team professionelle Interviews führt. Call-outs zeigen die Effizienzsteigerung und Zeitersparnis.",
+                "Voiceover": "So hast du mehr Zeit für deine Kernaufgaben – während wir uns um deine neuen Fachkräfte kümmern."
+            },
+            "SCENE 6": {
+                "Description": "Eine Landkarte erscheint, und Unternehmen aus verschiedenen Branchen (z. B. Spital, Bauunternehmen) werden hervorgehoben.",
+                "Voiceover": "Profitier von unserem Netzwerk – für jede Branche, in jeder Region."
+            },
+            "SCENE 7": {
+                "Description": "Ein Computerbildschirm zeigt die RecruitPro-Website mit einem 'Abo zusammenstellen'-Button. Das Logo und die CI-Farben sind prominent platziert.",
+                "Voiceover": "Schau auf unsere Website und stell dein Abo individuell zusammen! Mit RecruitPro wird die Mitarbeitersuche ein Kinderspiel."
+            },
+            "ContactInfo": {
+                "Website": "www.recruitpro.example",
+                "Email": "kontakt@recruitpro.example"
+            }
+        }
+    },
+    {
+        "tags": {
+            "industry": "Finance",
+            "business_type": "Baufinanzierungsberatung",
+            "video_style": "Explainer Video"
+        },
+        "brief": {
+            "Firmenname": "BaufiPlus - Wir realisieren Träume",
+            "Bearbeiter": "Alexander Hofer - Inhaber & Geschäftsführer",
+            "E-Mail": "kontakt@baufiplus.example",
+            "Thema": "Warum ist BaufiPlus der ideale Ansprechpartner für Immobilienfinanzierungen?",
+            "Stil": "Cartoon",
+            "Länge": "60 Sekunden",
+            "Zielgruppe": {
+                "Prio 1": "Erwachsene zwischen 25-45 Jahren, die sich eine Immobilie kaufen wollen, insbesondere Familien",
+                "Prio 2": "Kapitalanleger und Investoren, Erwachsene zwischen 25-65 Jahren"
+            },
+            "Ansprache": "Du",
+            "Unternehmen": "Unabhängiges Baufinanzierungsberatungsunternehmen, das Orientierung und Fachwissen bietet.",
+            "Zielgruppenprobleme": [
+                "Schwierigkeiten, eine Bank zu finden, die das Vorhaben finanziert",
+                "Den besten Finanzierungsvorschlag zu identifizieren"
+            ],
+            "Lösungsansatz": [
+                "Passende Bank für das Vorhaben finden, auch bei schwierigen Bedingungen",
+                "Besten Finanzierungsvorschlag mit optimalen Konditionen identifizieren"
+            ],
+            "Angebotsvorteile": [
+                "Zuverlässigkeit",
+                "Vertrauenswürdigkeit",
+                "Fachkompetenz",
+                "Handlungsschnelligkeit",
+                "Bereitschaft zur 'Extrameile'",
+                "Unabhängige Beratung ohne Bindung an Banken/Produkte"
+            ],
+            "CTA": "Die Webseite besuchen oder die Google-Bewertungen lesen",
+            "Zentrale Informationen": [
+                "Unabhängiger Baufinanzierer",
+                "Problemlöser und Orientierung-Schaffer",
+                "Wissen vermitteln, damit Kunden eigenständige Entscheidungen treffen können"
+            ],
+            "Konkurrenz": [
+                "Große Online-Vergleichsportale für Baufinanzierung"
+            ],
+            "Stimmung": "Selbstbewusst, humorvoll, vertrauenserweckend"
+        },
+        "script": {
+            "SCENE 1": {
+                "Description": "Ein junger Mann sieht ein 'zu verkaufen'-Schild vor einem Einfamilienhaus und stellt sich vor, dort mit seiner Familie zu leben.",
+                "Voiceover": "Du willst deinen Traum von der eigenen Immobilie realisieren."
+            },
+            "SCENE 2": {
+                "Description": "Eine graue Wolke zieht auf, der Mann grübelt: 'Kann ich mir das leisten?', 'Wie hoch wäre die Rate?', 'Wieviel Eigenkapital brauche ich?'",
+                "Voiceover": "Doch welche Bank würde deinen Traum überhaupt finanzieren? Und welche Art der Baufinanzierung passt am besten zu deiner persönlichen Lage?"
+            },
+            "SCENE 3": {
+                "Description": "Alex wischt die grauen Wolken mit einer Handbewegung weg und bringt Optimismus zurück.",
+                "Voiceover": "Bei BaufiPlus finde ich mit dir zusammen die passende Bank mit den besten Konditionen für dein Projekt."
+            },
+            "SCENE 4": {
+                "Description": "Alex stellt sich vor, der Mann lächelt hoffnungsvoll und beide unterhalten sich angeregt.",
+                "Voiceover": "Hi, ich bin Alex – dein unabhängiger Baufinanzierungsberater vor Ort."
+            },
+            "SCENE 5": {
+                "Description": "Split-Screen: Der Mann wird allein von der Bank abgelehnt. Mit Alex an seiner Seite wird der Antrag genehmigt.",
+                "Voiceover": "Jeder Fall ist einzigartig. Deshalb ist es essentiell, dass wir deine Finanzierungs-Story so erzählen, dass die Bank sie auch versteht."
+            },
+            "SCENE 6": {
+                "Description": "Alex erklärt dem Mann die Finanzierungsmöglichkeiten und ist telefonisch erreichbar, um Fragen zu klären.",
+                "Voiceover": "Mein Ansatz? Ich nehme mir Zeit, deine Situation zu verstehen, gebe dir mein Fachwissen weiter und bin stets für dich erreichbar."
+            },
+            "SCENE 7": {
+                "Description": "Google-Bewertungen werden gezeigt, um Vertrauen zu stärken.",
+                "Voiceover": "Fast 200 Immobilienträume durfte ich schon verwirklichen helfen …"
+            },
+            "SCENE 8": {
+                "Description": "Alex sitzt lächelnd in seinem Büro am Laptop. Kontaktdaten und ein 'Beratungsgespräch vereinbaren'-Button erscheinen.",
+                "Voiceover": "… – erzähl' mir doch deinen. Vereinbare ein unverbindliches Beratungsgespräch auf baufiplus.example."
+            }
+        }
+    },
+    {
+        "tags": {
+            "industry": "Nonprofit",
+            "business_type": "Verein und Verband",
+            "video_style": "Explainer Video"
+        },
+        "brief": {
+            "Firmenname": "GemeinWohl Netzwerk",
+            "Bearbeiter": "Unbekannt",
+            "E-Mail": "Unbekannt",
+            "Thema": "Verbandvorstellung und Vernetzung von Vereinen und Verbänden",
+            "Stil": "Whiteboard",
+            "Länge": "60 Sekunden",
+            "Zielgruppe": [
+                "Vereine",
+                "Verbände",
+                "Firmen mit gemeinwohlorientierter Vision"
+            ],
+            "Ansprache": "Du",
+            "Unternehmen": "Ein gemeinnütziger Verband, der durch Vernetzung, Austausch und Unterstützung Vereine und Verbände stärkt, mit einem Fokus auf Hilfe zur Selbsthilfe und völkerverständigende Projekte.",
+            "Zielgruppenprobleme": [
+                "Vereine fühlen sich isoliert und unsichtbar.",
+                "Aufwendige Mitgliedsverwaltung und hohe Kosten.",
+                "Unsicherheiten bei rechtlichen Anforderungen und Datenverwaltung.",
+                "Fehlende Vernetzungs- und Austauschmöglichkeiten."
+            ],
+            "Lösungsansatz": [
+                "Gemeinsame IT-Lösungen für Verwaltung und Sichtbarkeit.",
+                "Persönliche Treffen und digitale Vernetzung.",
+                "Plattform zur Förderung karitativer Projekte und Interessengruppen."
+            ],
+            "Angebotsvorteile": [
+                "Einzigartige Vereinssuchmaschine für Sichtbarkeit.",
+                "Exklusive Angebote wie Verbandsvereinbarungen, Mobil- und Versicherungslösungen.",
+                "Ein großer gemeinsamer Rechtsraum für Austausch und Zusammenarbeit."
+            ],
+            "CTA": [
+                "Werde Mitglied in unserem Verband.",
+                "Nimm Kontakt auf und informiere dich über die Vorteile."
+            ],
+            "Zentrale Informationen": [
+                "Förderung und Vernetzung von Vereinen und Verbänden.",
+                "Exklusive Vorteile und innovative IT-Lösungen.",
+                "Gemeinsames Wachstum und Austausch in einem großen Netzwerk."
+            ],
+            "Konkurrenz": [
+                "Keine spezifischen Mitbewerber angegeben"
+            ],
+            "Stimmung": "Seriös, vertrauenserweckend, lebendig, fröhlich, menschlich, kommunikativ"
+        },
+        "script": {
+            "SCENE 1": {
+                "Description": "Ein isolierter Verein mit frustrierten Mitgliedern. Niemand weiß, dass es ihn gibt.",
+                "Voiceover": "Fühlst du dich mit deinem Verein manchmal unsichtbar oder allein gelassen?"
+            },
+            "SCENE 2": {
+                "Description": "Eine chaotische Verwaltung mit Papierstapeln und überforderte Mitglieder.",
+                "Voiceover": "Die Verwaltung deines Vereins ist aufwendig, teuer und frisst wertvolle Zeit?"
+            },
+            "SCENE 3": {
+                "Description": "Das GemeinWohl Netzwerk erscheint als Brücke zwischen Vereinen. Mitglieder kommen zusammen und tauschen sich aus.",
+                "Voiceover": "Das GemeinWohl Netzwerk vernetzt, unterstützt und macht Vereine sichtbar!"
+            },
+            "SCENE 4": {
+                "Description": "Ein Dashboard zeigt digitale Lösungen wie Mitgliederverwaltung, Veranstaltungskalender und Kommunikationstools.",
+                "Voiceover": "Unsere innovative Plattform erleichtert die Verwaltung und bringt dich mit anderen Vereinen zusammen."
+            },
+            "SCENE 5": {
+                "Description": "Glückliche Vereinsmitglieder organisieren gemeinsam eine Veranstaltung und feiern ihren Erfolg.",
+                "Voiceover": "Gemeinsam stark: Vernetzung, Austausch und ein gemeinsames Vereinsleben für das Gemeinwohl!"
+            },
+            "SCENE 6": {
+                "Description": "Das Logo des GemeinWohl Netzwerks erscheint mit Kontaktmöglichkeiten und einem Button: 'Jetzt Mitglied werden'.",
+                "Voiceover": "Sei Teil der Vision. Werde Mitglied beim GemeinWohl Netzwerk und gestalte die Zukunft deines Vereins!"
+            }
+        }
+    },
+    {
+        "tags": {
+            "industry": "Wellness and Lifestyle",
+            "business_type": "Handcrafted Glass and Water Enhancement Products",
+            "video_style": "Flat Style Explainer Video"
+        },
+        "brief": {
+            "Firmenname": "PureGlas",
+            "Bearbeiter": "Florian Köhler",
+            "E-Mail": "office@pureglas.example",
+            "Thema": "Steinheilkunde und Wasserenergetisierung mit handgefertigten Glasstäben",
+            "Stil": "Flat Style",
+            "Länge": "30 Sekunden",
+            "Zielgruppe": [
+                "Wellness- und gesundheitsbewusste Menschen (21 bis 50+ Jahre)",
+                "Luxusorientierte Kunden, überwiegend Frauen (80%)"
+            ],
+            "Ansprache": "Sie",
+            "Unternehmen": "Ein Glasbläser-Meisterbetrieb, der handgefertigte Produkte für die Wasseraufwertung mit Mineralien bietet. Jedes Produkt ist ein Unikat und kombiniert Tradition mit modernem Design.",
+            "Zielgruppenprobleme": [
+                "Verwirrung durch breites Angebot an Mineralien",
+                "Umständliche Reinigung und zerbrechliche Glasstäbe am Markt",
+                "Suche nach robusten, luxuriösen und ästhetischen Lösungen"
+            ],
+            "Lösungsansatz": [
+                "Spülmaschinenfeste Glasstäbe mit bruchfestem Laborglas",
+                "Elegante, handgefertigte Designs, die funktional und ästhetisch sind",
+                "Eingeschmolzenes Logo und Zertifikat für jedes Unikat"
+            ],
+            "Angebotsvorteile": [
+                "Höchste Qualität aus Laborglas",
+                "Mineralien für Wasserenergetisierung",
+                "Handgefertigte, nummerierte Unikate"
+            ],
+            "CTA": [
+                "Besuchen Sie unseren Online-Shop und bringen Sie Positivität in Ihr Wasser!"
+            ],
+            "Konkurrenz": [
+                "Andere Anbieter von Wasseraufwertungs-Produkten"
+            ],
+            "Stimmung": "Stilvoll, elegant und anmutig"
+        },
+        "script": {
+            "SCENE 1": {
+                "Description": "Eine elegante Frau gießt Wasser in eine Karaffe. Lichtreflexe tanzen auf dem Wasser, der Glasstab wird sanft eingeführt, der Mineralstein funkelt dezent.",
+                "Voiceover": "Veredeln Sie Ihr Wasser mit der puren Kraft der Natur – handgefertigte Glasstäbe von PureGlas."
+            },
+            "SCENE 2": {
+                "Description": "Der Glasstab wird in Nahaufnahme gezeigt, während das PureGlas-Logo sichtbar ist. Es folgt ein Zoom auf die Wasserstruktur, die sich harmonisch verändert.",
+                "Voiceover": "Jedes Stück ist ein Unikat, hergestellt mit hochwertigem Laborglas und ausgewählten Mineralien."
+            },
+            "SCENE 3": {
+                "Description": "Split-Screens zeigen unterschiedliche Anwendungen: eine Frau nutzt den Glasstab zu Hause, eine andere im Yogastudio. Die Reinigung des Glasstabs wird in einer modernen Küche gezeigt.",
+                "Voiceover": "Robust, langlebig und spülmaschinenfest – ideal für jede Lebenslage, ob Zuhause oder unterwegs."
+            },
+            "SCENE 4": {
+                "Description": "Ein Glasstab wird aus einer luxuriösen Verpackung gezogen, begleitet von einem Zertifikat. Die Szene endet mit einer stilvollen Aufnahme der Produktseite auf der PureGlas-Website.",
+                "Voiceover": "Erleben Sie Exklusivität in ihrer reinsten Form. Entdecken Sie Ihr persönliches Unikat auf pureglas.example."
+            },
+            "ContactInfo": {
+                "Website": "www.pureglas.example",
+                "Email": "office@pureglas.example",
+                "Instagram": "Instagram profile link"
+            }
+        }
+    },
+    {
+        "company_name": "MediaBoost",
+        "document_handler": "Jonas Keller",
+        "email": "j.keller@mediaboost.example",
+        "topic": "Unternehmensvorstellung",
+        "video_style": "Erklärvideo Basic - Cartoon",
+        "target_audience": [
+            "Detailhändler",
+            "Schuhgeschäft",
+            "Handwerker",
+            "Friseur",
+            "Kleidergeschäft",
+            "Fischerladen",
+            "Solarium",
+            "Tanzschule"
+        ],
+        "about_company": "We help with videos and social media marketing to attract new customers. We accompany our clients in a three-month coaching program to teach them social media marketing at the highest level while significantly reducing marketing costs.",
+        "addressing_audience": "Du",
+        "target_audience_problems": [
+            "Neukunden Gewinnung",
+            "Bestandskunden abschliessen",
+            "Sichtbarkeit",
+            "Kein Budget"
+        ],
+        "solution": [
+            "Marketing-based videos and proper social media marketing to increase reach and visibility.",
+            "Create profiles on IG, TikTok.",
+            "Explain offerings via Stories.",
+            "Create on-site explainer videos.",
+            "Run campaigns.",
+            "Offer coaching programs."
+        ],
+        "unique_selling_points": [
+            "We teach clients how to manage social media marketing themselves, reducing costs.",
+            "Deliver outstanding results."
+        ],
+        "call_to_action": "Contact us via email or phone and book an initial consultation.",
+        "key_information": [
+            "We help anyone, regardless of their current level.",
+            "We have solutions for every budget.",
+            "We operate regionally."
+        ],
+        "competitors": [
+            "Andere Social-Media-Agenturen"
+        ],
+        "story_idea": "First highlight the customer's problem, then briefly present the solution and prompt them to schedule a meeting. Example: 'You lack visibility? Listen up: Social Media Marketing, cost-saving, increased reach.'",
+        "tone": "Serious ('You have a problem; it is time to solve it. Here is the solution.')"
+    },
+    {
+        "tags": {
+            "industry": "Construction",
+            "business_type": "General Contractor",
+            "video_style": "Explainer Video - Line Style"
+        },
+        "brief": {
+            "Firmenname": "BauPartner AG",
+            "Bearbeiter": "Stefan Klein",
+            "E-Mail": "info@baupartner.example",
+            "Thema": "General Contractor Services for Stress-Free Renovations",
+            "Stil": "Line Style Animation",
+            "Länge": "60 Sekunden",
+            "Zielgruppe": [
+                "Immobilienbesitzer"
+            ],
+            "Ansprache": "Sie",
+            "Unternehmen": "Ein erfahrenes Generalbauunternehmen mit über 40 Jahren Erfahrung, spezialisiert auf stressfreie und effiziente Bauprojekte, inklusive Planung, Bauleitung und Gewährleistung.",
+            "Zielgruppenprobleme": [
+                "Komplexität bei der Koordination mehrerer Gewerke",
+                "Unerwartete Kosten und Verzögerungen",
+                "Fehlende Transparenz und Gewährleistung"
+            ],
+            "Lösungsansatz": [
+                "Ein Ansprechpartner für alle Gewerke",
+                "Kostendeckelung und transparente Planung",
+                "Komplette Gewährleistung durch die BauPartner AG"
+            ],
+            "Angebotsvorteile": [
+                "Über 40 Jahre Erfahrung",
+                "Effiziente Renovierungen oft in nur 10 Tagen",
+                "Ein eingespieltes Team und transparente Prozesse"
+            ],
+            "CTA": [
+                "Setzen Sie Ihr Umbauvorhaben mit uns um – fordern Sie jetzt Ihre kostenlose Offerte an!"
+            ],
+            "Konkurrenz": [
+                "Nicht spezifiziert"
+            ],
+            "Stimmung": "Lustig und ernst – unterhaltsam, locker, aber dennoch seriös und professionell"
+        },
+        "script": {
+            "SCENE 1": {
+                "Description": "Ein Immobilienbesitzer träumt von seinem renovierten Haus, aber der Traum wird schnell zum Albtraum: steigende Kosten, widersprüchliche Aussagen von Handwerkern und Zeitverlust.",
+                "Voiceover": "Ein Bauprojekt auf eigene Faust wird schnell zum Albtraum: Angebote einholen, Gewerke managen, Kosten steigen unerwartet – und jeder Handwerker erzählt etwas anderes."
+            },
+            "SCENE 2": {
+                "Description": "Das Icon der BauPartner AG erscheint und alle Baustellen-Icons werden von einer Linie verbunden, die die Organisation und Sicherheit symbolisiert.",
+                "Voiceover": "Mit der BauPartner AG sparen Sie Zeit, Geld und Nerven. Als Generalunternehmer bringen wir alle nötigen Fachleute mit."
+            },
+            "SCENE 3": {
+                "Description": "Von der BauPartner AG gehen Linien zu einzelnen Gewerken, die ihre Arbeit effizient ausführen. Die Linien leuchten und symbolisieren erfolgreiche Zusammenarbeit.",
+                "Voiceover": "Von der Planung bis zur letzten Schraube sind wir ein eingespieltes Team."
+            },
+            "SCENE 4": {
+                "Description": "Eine Timeline zeigt 40 Jahre Erfahrung, mit erfolgreichen Projekten, symbolisiert durch lachende Gesichter und zufriedene Kunden.",
+                "Voiceover": "Seit über 40 Jahren sorgen wir dafür, dass Ihr Projekt stressfrei und pünktlich umgesetzt wird – oft in nur 10 Tagen."
+            },
+            "SCENE 5": {
+                "Description": "Eine animierte Tabelle zeigt eine transparente Kostenübersicht, die klar unter dem Budget bleibt.",
+                "Voiceover": "Sie erhalten von uns eine detaillierte, transparente Kostenübersicht – ohne Überraschungen."
+            },
+            "SCENE 6": {
+                "Description": "Ein Haus mit auftauchenden Rissen. Die BauPartner AG regelt die Gewährleistung mit dem zuständigen Gewerk, das die Reparaturen übernimmt.",
+                "Voiceover": "Dabei übernehmen wir die gesamte Gewährleistung. Sie müssen sich nie wieder mit einzelnen Unternehmen herumschlagen."
+            },
+            "SCENE 7": {
+                "Description": "Der Eigentümer und BauPartner AG schütteln sich die Hände. Kontaktdaten und ein großer Button für die Offertenanfrage erscheinen.",
+                "Voiceover": "Geben Sie Ihr Projekt in sichere Hände – fordern Sie jetzt Ihre kostenlose Offerte an."
+            },
+            "ContactInfo": {
+                "Website": "www.baupartner.example",
+                "Email": "info@baupartner.example"
+            }
+        }
+    },
+    {
+        "tags": {
+            "industry": "Marketing/Advertising",
+            "business_type": "Marketing Agency",
+            "video_style": "Ad Video"
+        },
+        "brief": {
+            "Firmenname": "Sichtbar Lokal",
+            "Thema": "Dienstleistungen vorstellen",
+            "Stil": "Flat",
+            "Länge": "60 Sekunden",
+            "Sprechertext": "120 Wörter",
+            "Zielgruppe": "Klein- und Mittelunternehmen aller Branchen, insbesondere Handwerksbetriebe, Restaurants und Beauty Salons",
+            "Ansprache": "Du",
+            "Zielgruppenprobleme": [
+                "Kunden leben bisher von Mundpropaganda",
+                "Haben wenig digitale Präsenz",
+                "Wollen digital aktiv werden, aber mit geringem Budget",
+                "Verbringen zu viel Zeit mit Sales und Marketing",
+                "Verstehen digitale Tools und Prozesse nicht gut"
+            ],
+            "Lösungsansatz": "Optimierung von Google My Business Einträgen, Verbesserung der Auffindbarkeit und Sichtbarkeit auf Google Maps.",
+            "Angebotsvorteile": [
+                "Transparente Messbarkeit",
+                "Faire Preise",
+                "Flexible Vertragslaufzeiten",
+                "Regionale Spezialisierung",
+                "Persönlicher Ansprechpartner"
+            ],
+            "CTA": "Jetzt zum kostenlosen Beratungsgespräch anmelden",
+            "Zentrale Informationen": [
+                "Fokus auf Google Maps (Google My Business)",
+                "Optimierung von Geschäftseinträgen (Leistungen, Bilder, Textinhalte)",
+                "Suchmaschinenoptimierung (SEO)",
+                "Publikation von Firmenneuigkeiten und Angeboten",
+                "Transparente Erfolgsüberwachung mit Google Analytics"
+            ],
+            "Stimmung": "Locker, menschlich, professionell/seriös, dynamisch"
+        },
+        "script": {
+            "SCENE 1": {
+                "Description": "Die Szene beginnt mit einer Nahaufnahme eines kleinen Handwerksbetriebs oder Ladens. Der Inhaber schaut stolz auf sein Geschäft.",
+                "Voiceover": "Deine bestehenden Kunden schätzen deine Arbeit und kommen gerne wieder."
+            },
+            "SCENE 2": {
+                "Description": "Ein potenzieller Kunde scrollt auf seinem Handy durch Google Maps und überscrollt den Eintrag des Unternehmers.",
+                "Voiceover": "Doch ein gutes Angebot allein reicht nicht, wenn es online in der Masse untergeht."
+            },
+            "SCENE 3": {
+                "Description": "Patrick und Marco treten ins Bild, stellen sich vor, und zeigen dem Inhaber Optimierungsmöglichkeiten für seinen Google My Business-Eintrag.",
+                "Voiceover": "Damit dein Unternehmen in deiner Region als Top-Anbieter sichtbar wird, brauchst du optimale Auffindbarkeit."
+            },
+            "SCENE 4": {
+                "Description": "Ein Diagramm zeigt steigende Besucherzahlen auf Google Analytics. Der Inhaber lächelt zufrieden, während Patrick und Marco ihm das Dashboard erklären.",
+                "Voiceover": "Wir begleiten dich durch den gesamten Prozess und machen deinen Erfolg messbar."
+            },
+            "SCENE 5": {
+                "Description": "Ein beschleunigter Zeitraffer zeigt, wie der Google Maps-Eintrag des Inhabers Woche für Woche an Position gewinnt.",
+                "Voiceover": "Das Resultat: deine Position bei Google Maps verbessert sich dauerhaft – so wirst du in deiner Region für deine Zielgruppe sichtbar."
+            },
+            "SCENE 6": {
+                "Description": "Der Inhaber sitzt mit Patrick und Marco an einem Tisch. Sie hören aufmerksam zu und zeigen ihm flexible Vertragslaufzeiten und faire Preise.",
+                "Voiceover": "Bei Sichtbar Lokal setzen wir auf Transparenz und verlässliche Kommunikation – mit einem festen Ansprechpartner, der stets für dich erreichbar ist."
+            },
+            "SCENE 7": {
+                "Description": "Die Map aus Szene 5 erscheint erneut, diesmal mit dem Eintrag 'Deine Firma', der nach oben gerankt wird. Kontaktdaten und ein Button blenden sich ein.",
+                "Voiceover": "Trag' dich jetzt für ein kostenloses Beratungsgespräch ein und werde endlich auch online gefunden!"
+            }
+        }
+    }
+]
