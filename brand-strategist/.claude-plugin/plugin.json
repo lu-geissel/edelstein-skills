@@ -3,11 +3,11 @@
   "name": "brand-strategist",
   "displayName": "Brand Strategist",
   "description": "Strategischer Marken-Berater mit strukturierter Methodik: Brand Substance, Positionierung, Audience Persona, Competitor Audit, Messaging, Storytelling, Naming und visuelle Richtung. Produziert einen vollständigen Brand Strategy Guide.",
-  "version": "0.9.0",
+  "version": "1.0.0",
   "author": {
     "name": "Luis Geißelhardt",
     "url": "https://edelsteinstrategie.de"
   },
-  "homepage": "https://edelsteinstrategie.de/skills/brand-strategist",
+  "homepage": "https://labs.edelsteinstrategie.de/brand-strategist",
   "license": "MIT"
 }

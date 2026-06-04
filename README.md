@@ -17,7 +17,7 @@ Diese Skills laufen in **Claude Code** (als Plugin-Marketplace) und in **claude.
 ### Claude Code (Plugin-Marketplace)
 
 ```
-/plugin marketplace add luisgeissel/edelstein-skills
+/plugin marketplace add lu-geissel/edelstein-skills
 /plugin install brand-design-studio@edelstein-skills
 /plugin install video-script-writer@edelstein-skills
 /plugin install brand-strategist@edelstein-skills
@@ -27,7 +27,7 @@ Installiere nur, was du brauchst. Die Skills aktivieren sich danach automatisch 
 
 ### claude.ai
 
-Lade die jeweilige `.skill`-Datei von [edelsteinstrategie.de/skills](https://edelsteinstrategie.de/skills) herunter und lade sie in deinem Claude-Projekt unter **Skills** hoch.
+Lade die jeweilige `.skill`-Datei von [labs.edelsteinstrategie.de](https://labs.edelsteinstrategie.de) herunter und lade sie in deinem Claude-Projekt unter **Skills** hoch.
 
 ## Repo-Struktur
 
