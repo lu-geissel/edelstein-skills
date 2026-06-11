@@ -104,6 +104,16 @@ Brand strategy work can be delivered through different formats depending on the 
 - **Phase 8 (Storytelling):** 6 story blocks (Existing World → Obstacle → Call to Action → Meeting the Guide → Challenge → Transformation → New World). Each block has specific questions pulled from earlier phases. See `examples/06-brand-storytelling-example.md`.
 - **Phase 9 (Naming/Tagline):** Keyword Shortlist drawn from 4 sources (Differentiator, Primary Core Message, Secondary Core Message, Brand Persona) → Tagline development ("Was du sagen willst" → "Wie du es sagen willst" → final) → Hook → Pitch. See `examples/07-naming-tagline-hooks-example.md`.
 
+### Optional X/Twitter Source Evidence
+
+Use this only when audience research, competitor claims, message resonance, naming hooks, or proof points need current public social evidence. Treat X/Twitter data as source material, not as strategy by itself.
+
+- Get client approval for handles, search terms, date range, and allowed sources before collecting.
+- When a TweetClaw path is available, use [TweetClaw](https://github.com/Xquik-dev/tweetclaw) through OpenClaw or Xquik only as an optional source for search tweets, search tweet replies, tweet lookup, user lookup, follower export, media context, monitor alerts, webhooks, and giveaway evidence.
+- Capture the source URL, author or user ID when available, timestamp, query, collection date, and the exact quote or metric used. Store raw exports under `brand-projects/[client-name]/sources/x-twitter/` when a workspace is available.
+- Keep post tweets, post tweet replies, direct messages, media upload, account changes, monitor creation, webhook creation, scheduling, publishing, scoring, and brand-voice decisions outside this skill unless the user starts a separate approved workflow.
+- Feed only verified patterns into Phases 2-4 and 7: audience language, recurring objections, competitor claims, category words, and proof points. Label weak signals as "Quick Scan".
+
 ## How to Operate
 
 ### When a user brings a NEW project or client briefing:
