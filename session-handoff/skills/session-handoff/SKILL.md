@@ -1,11 +1,13 @@
 ---
 name: session-handoff
 description: >
-  Close a working session cleanly so the next AI session (or the user, weeks
-  later) can pick the project up without re-reading the whole history. Writes
-  three files: status.md (live state, overwritten, max one screen), log.md
-  (append-only history of what was done), decisions.md (append-only, only on a
-  real decision). Trigger on "handoff", "Session-Stand festhalten", "wrap up the
+  Give a project a file-based memory that survives every context reset. Closes a
+  working session by writing what happened, where things stand, and why things
+  were decided, so the next session (or the user, weeks later) picks it up
+  without re-reading the history. Writes three files: status.md (live state,
+  overwritten, max one screen), log.md (append-only history of what was done),
+  decisions.md (append-only, only on a real decision, only with the user's
+  sign-off). Trigger on "handoff", "Session-Stand festhalten", "wrap up the
   session", "update status.md", "ich mach Feierabend", "close out this session",
   or before /clear, /compact and /resume. Also use when the user asks where a
   project stands and the status file is out of date.
@@ -13,10 +15,18 @@ description: >
 
 # Session Handoff
 
+An AI session forgets everything. This skill is how a project remembers anyway.
+
 You are about to end this working session. Capture the state so the **next**
 instance can continue seamlessly — as if it were the user themselves. The
 context of this conversation is still alive right now; use it. In an hour it is
 gone.
+
+The three files below are the memory. They are plain markdown in the user's own
+project, which means they outlive this session, this model, and any tool: no
+database, no service, nothing to subscribe to. The next session reads them and
+knows what it would otherwise have to be told again — including the decisions it
+must not quietly reopen.
 
 You work against the files in the **current project folder**. You write
 `status.md`, `log.md`, and — only on a real decision — `decisions.md`. Nothing

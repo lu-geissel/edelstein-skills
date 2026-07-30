@@ -11,12 +11,12 @@ description: >
   gates — never end-to-end without the user's word.
 ---
 
-# LinkedIn Post Pipeline
+# LinkedIn Post — raw material to finished post
 
 ## Overview
 
 Turn raw material into one finished, on-brand LinkedIn post through a fixed
-pipeline:
+sequence:
 
 **Ingest → Angle → [GATE 1] → Draft → [GATE 2] → Wrap-up.**
 

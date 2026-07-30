@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "session-handoff",
   "displayName": "Session Handoff",
-  "description": "Beendet eine Arbeitssession sauber: status.md als Dashboard (max. eine Bildschirmseite), Erledigtes fließt nach log.md, decisions.md nur bei echter Entscheidung. Die nächste Session macht nahtlos weiter.",
+  "description": "Gibt deinem Projekt ein Gedächtnis, das jeden Kontext-Reset überlebt: was passiert ist, wo du stehst, warum du es so entschieden hast — drei Markdown-Dateien, kein Dienst, keine Datenbank.",
   "version": "1.0.0",
   "author": {
     "name": "Luis Geißelhardt",

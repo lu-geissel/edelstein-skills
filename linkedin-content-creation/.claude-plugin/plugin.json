@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "linkedin-content-creation",
+  "displayName": "LinkedIn Content Creation",
+  "description": "Aus Sprachnotiz, Video, PDF oder einer groben Idee wird ein fertiger LinkedIn-Post: erst der Winkel, dann der Text. Hook zuerst, Faktencheck-Pflicht, Edit-Pass mit frischem Blick, zwei harte Freigaben.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Luis Geißelhardt",
+    "url": "https://edelsteinstrategie.de"
+  },
+  "homepage": "https://labs.edelsteinstrategie.de/linkedin-content-creation",
+  "license": "MIT"
+}

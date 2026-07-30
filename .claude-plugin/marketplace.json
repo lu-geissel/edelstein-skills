@@ -40,7 +40,7 @@
     {
       "name": "voiceprint",
       "source": "./voiceprint",
-      "description": "Destilliert aus 3–20 echten Schreibproben ein wiederverwendbares Stimmprofil (VOICE.md), inklusive Selbsttest und Anti-Slop-Liste.",
+      "description": "Schreib mit AI in deiner eigenen Stimme: destilliert aus deinen echten Texten ein VOICE.md, das jede AI vor dem Schreiben liest — inklusive Selbsttest und Anti-Slop-Bannliste.",
       "version": "1.0.0",
       "author": {
         "name": "Luis Geißelhardt",
@@ -48,9 +48,9 @@
       }
     },
     {
-      "name": "linkedin-pipeline",
-      "source": "./linkedin-pipeline",
-      "description": "Aus Rohmaterial wird ein fertiger LinkedIn-Post: Ingest → Angle → Freigabe → Draft → Freigabe. Hook-first, Faktencheck-Pflicht, Edit-Pass mit frischem Blick.",
+      "name": "linkedin-content-creation",
+      "source": "./linkedin-content-creation",
+      "description": "Aus Sprachnotiz, Video, PDF oder einer groben Idee wird ein fertiger LinkedIn-Post: erst der Winkel, dann der Text. Hook zuerst, Faktencheck-Pflicht, Edit-Pass mit frischem Blick, zwei harte Freigaben.",
       "version": "1.0.0",
       "author": {
         "name": "Luis Geißelhardt",
@@ -60,7 +60,7 @@
     {
       "name": "jour-fixe",
       "source": "./jour-fixe",
-      "description": "Bereitet das wiederkehrende Status-Meeting vor: Quellen ziehen, Vorwoche gegen Ist abgleichen, Slides abstimmen, nach Freigabe Deck erzeugen.",
+      "description": "Die wöchentliche Meeting-Vorbereitung, erledigt: zieht deine Quellen, gleicht die Vorwoche gegen das Ist ab, findet die Lücke vor dem Termin und baut nach deiner Freigabe das Deck.",
       "version": "1.0.0",
       "author": {
         "name": "Luis Geißelhardt",
@@ -70,7 +70,7 @@
     {
       "name": "session-handoff",
       "source": "./session-handoff",
-      "description": "Beendet eine Arbeitssession sauber: status.md als Dashboard, Erledigtes nach log.md, decisions.md nur bei echter Entscheidung.",
+      "description": "Gibt deinem Projekt ein Gedächtnis, das jeden Kontext-Reset überlebt: was passiert ist, wo du stehst, warum du es so entschieden hast — drei Markdown-Dateien, kein Dienst, keine Datenbank.",
       "version": "1.0.0",
       "author": {
         "name": "Luis Geißelhardt",
@@ -80,7 +80,7 @@
     {
       "name": "fable-prompter",
       "source": "./fable-prompter",
-      "description": "Macht aus jeder groben Idee einen fertigen, abschickbaren Prompt für Claude Fable 5 in Chat und Cowork — ohne Platzhalter.",
+      "description": "Baut mit Opus 5 den Prompt, den du in Fable 5 abschickst: präzise genug, dass keine Nachfrage-Runden und keine Tokens verloren gehen. Ohne Platzhalter, fertig zum Kopieren.",
       "version": "1.0.0",
       "author": {
         "name": "Luis Geißelhardt",

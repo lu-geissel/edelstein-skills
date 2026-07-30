@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "jour-fixe",
   "displayName": "Jour Fixe",
-  "description": "Bereitet das wiederkehrende Status-Meeting vor: Quellen ziehen, Vorwoche gegen Ist abgleichen, Slides im Chat abstimmen, nach Freigabe Deck erzeugen (Gamma, Markdown, Slide-Text oder Dokument). Quellen und Output frei konfigurierbar.",
+  "description": "Die wöchentliche Meeting-Vorbereitung, erledigt: zieht deine Quellen, gleicht die Vorwoche gegen das Ist ab, findet die Lücke vor dem Termin und baut nach deiner Freigabe das Deck.",
   "version": "1.0.0",
   "author": {
     "name": "Luis Geißelhardt",

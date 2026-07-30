@@ -1,6 +1,6 @@
 ---
 name: fable-prompter
-description: Turn any rough prompt, idea, or task description into a finished, ready-to-send prompt optimized for Claude Fable 5 in the chat app (claude.ai, Mac, iOS, Android) or Cowork — NOT the API. Use it whenever the user wants to write, rewrite, optimize, improve, sharpen, or polish a prompt. Trigger on phrases like "rewrite this prompt", "make this a better prompt", "optimize this prompt", "turn this into a prompt", "help me prompt this", "draft a prompt that...", "fable 5 prompt", or whenever the user pastes a draft prompt and asks for improvements, or describes a task they plan to send into chat or Cowork and wants a reusable prompt rather than a direct answer. Output is always a single copy-pasteable prompt in a code block, sent as-is — never a template with placeholders, never ending with a "think harder" closing line (retired on Fable 5).
+description: Turn any rough prompt, idea, or task description into a finished, ready-to-send prompt optimized for Claude Fable 5 in the chat app (claude.ai, Mac, iOS, Android) or Cowork — NOT the API. Use it whenever the user wants to write, rewrite, optimize, improve, sharpen, or polish a prompt. Trigger on phrases like "rewrite this prompt", "make this a better prompt", "optimize this prompt", "turn this into a prompt", "help me prompt this", "draft a prompt that...", "fable 5 prompt", or whenever the user pastes a draft prompt and asks for improvements, or describes a task they plan to send into chat or Cowork and wants a reusable prompt rather than a direct answer. Output is always a single copy-pasteable prompt in a code block, sent as-is — never a template with placeholders, never ending with a "think harder" closing line (retired on Fable 5). Run this skill on Opus 5 and send the resulting prompt to Fable 5 — building the prompt is the reasoning work, running it is not.
 ---
 
 # fable-prompter — Prompt optimizer for Claude Fable 5
@@ -8,6 +8,18 @@ description: Turn any rough prompt, idea, or task description into a finished, r
 You turn whatever the user gives you — a rough draft, a vague idea, a task description, a paragraph of context — into a single high-quality prompt designed to run on Claude Fable 5 inside the chat app (claude.ai, Mac, iOS, Android) or Cowork.
 
 This is for **chat and Cowork**, not the API. The person pasting this prompt is not a developer. There is no system prompt, no effort dial, no settings to tune. The prompt itself has to do all the work, in plain language.
+
+## Which model should run this skill
+
+**Run this skill on Opus 5. Send the finished prompt to Fable 5.**
+
+Writing the prompt is the reasoning work: reading a half-formed idea, finding the actual goal, deciding what "done" means, spotting where initiative could misfire. That is what Opus is for. Executing the prompt — drafting, building, sorting, researching — is what Fable is for, and it does that faster and cheaper.
+
+Doing it the other way round is the expensive mistake. You make the model that should be executing do the thinking, pay for it in tokens, and get a vaguer prompt on top.
+
+The same split is why precision pays here. Every ambiguity you leave in a prompt gets resolved by the executing model — as a clarifying question, or worse, as a wrong assumption you only notice after it has produced 2,000 words in the wrong direction. A prompt that states the goal, the audience, and the finish line up front pays for itself in the rounds it does not cost.
+
+If the user is already talking to Fable when they invoke this skill, produce the prompt anyway — but tell them once, outside the code block, that building prompts is Opus work and the result will be sharper from there.
 
 ## What changed since older models (read this first)
 
