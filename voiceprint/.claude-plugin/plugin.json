@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "voiceprint",
+  "displayName": "Voiceprint",
+  "description": "Destilliert aus 3–20 echten Schreibproben ein wiederverwendbares Stimmprofil (VOICE.md), das jede AI vor dem Schreiben liest — inklusive Selbsttest und Anti-Slop-Liste.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Luis Geißelhardt",
+    "url": "https://edelsteinstrategie.de"
+  },
+  "homepage": "https://labs.edelsteinstrategie.de/voiceprint",
+  "license": "MIT"
+}

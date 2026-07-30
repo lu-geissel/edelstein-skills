@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "fable-prompter",
+  "displayName": "Fable Prompter",
+  "description": "Macht aus jeder groben Idee einen fertigen, abschickbaren Prompt für Claude Fable 5 in Chat und Cowork — ohne Platzhalter, ohne Ausfüllfelder.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Luis Geißelhardt",
+    "url": "https://edelsteinstrategie.de"
+  },
+  "homepage": "https://labs.edelsteinstrategie.de/fable-prompter",
+  "license": "MIT"
+}

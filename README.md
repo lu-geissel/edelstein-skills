@@ -11,6 +11,11 @@ Diese Skills laufen in **Claude Code** (als Plugin-Marketplace) und in **claude.
 | **brand-design-studio** | Extrahiert Markenrichtlinien aus PDF, Website, Bild oder Text und wendet sie auf jedes Output-Format an. |
 | **video-script-writer** | Produktionsreife Skripte für animierte Erklär- und Werbevideos über einen 5-Phasen-Workflow. |
 | **brand-strategist** | Strukturierte Markenstrategie von Brand Substance über Positionierung bis Messaging, Storytelling und Naming. |
+| **voiceprint** | Destilliert aus 3–20 echten Schreibproben ein wiederverwendbares Stimmprofil (`VOICE.md`), das jede AI vor dem Schreiben liest. |
+| **linkedin-pipeline** | Aus Rohmaterial wird ein fertiger LinkedIn-Post — Ingest → Angle → Freigabe → Draft → Freigabe. Enthält zwei Skills: `linkedin-post` (Pipeline) und `linkedin-draft` (Schreib-Engine). |
+| **jour-fixe** | Bereitet das wiederkehrende Status-Meeting vor: Quellen ziehen, Vorwoche gegen Ist abgleichen, Slides abstimmen, nach Freigabe Deck erzeugen. |
+| **session-handoff** | Beendet eine Arbeitssession sauber: `status.md` als Dashboard, Erledigtes nach `log.md`, `decisions.md` nur bei echter Entscheidung. Bringt den `/handoff`-Command mit. |
+| **fable-prompter** | Macht aus jeder groben Idee einen fertigen, abschickbaren Prompt für Claude Fable 5 in Chat und Cowork — ohne Platzhalter. |
 
 ## Installation
 
@@ -18,6 +23,11 @@ Diese Skills laufen in **Claude Code** (als Plugin-Marketplace) und in **claude.
 
 ```
 /plugin marketplace add lu-geissel/edelstein-skills
+/plugin install voiceprint@edelstein-skills
+/plugin install linkedin-pipeline@edelstein-skills
+/plugin install jour-fixe@edelstein-skills
+/plugin install session-handoff@edelstein-skills
+/plugin install fable-prompter@edelstein-skills
 /plugin install brand-design-studio@edelstein-skills
 /plugin install video-script-writer@edelstein-skills
 /plugin install brand-strategist@edelstein-skills
@@ -29,6 +39,16 @@ Installiere nur, was du brauchst. Die Skills aktivieren sich danach automatisch 
 
 Lade die jeweilige `.skill`-Datei von [labs.edelsteinstrategie.de](https://labs.edelsteinstrategie.de) herunter und lade sie in deinem Claude-Projekt unter **Skills** hoch.
 
+## Was die Skills erwarten
+
+Drei der Skills arbeiten gegen Dateien in deinem Projekt statt nur gegen den Chat-Verlauf. Sie legen nichts ungefragt an — beim ersten Lauf fragen sie und richten die Struktur gemeinsam mit dir ein:
+
+- **linkedin-pipeline** erwartet einen `linkedin/`-Ordner mit `writing-brief.md` (deine Regeln), `gold-posts.md` (deine besten Posts als Referenz) und `posts/`. Fehlt das, läuft der Bootstrap.
+- **jour-fixe** liest `jour-fixe.config.md` — dort trägst du deine eigenen Quellen ein (Zeiterfassung, letztes Deck, Task-Board) und wählst das Output-Format.
+- **session-handoff** arbeitet mit `status.md`, `log.md` und `decisions.md` im aktuellen Projektordner.
+
+`voiceprint` und `linkedin-pipeline` greifen ineinander: das `VOICE.md` aus voiceprint ist genau das Stimmprofil, das die Pipeline vor jedem Draft liest.
+
 ## Repo-Struktur
 
 ```
@@ -39,11 +59,15 @@ edelstein-skills/
 │   ├── .claude-plugin/plugin.json
 │   └── skills/brand-design-studio/   ← SKILL.md + scripts + references
 ├── video-script-writer/
-│   ├── .claude-plugin/plugin.json
-│   └── skills/video-script-writer/
-└── brand-strategist/
-    ├── .claude-plugin/plugin.json
-    └── skills/brand-strategist/
+├── brand-strategist/
+├── voiceprint/
+├── linkedin-pipeline/
+│   └── skills/linkedin-post/ + skills/linkedin-draft/
+├── jour-fixe/
+├── session-handoff/
+│   ├── skills/session-handoff/
+│   └── commands/handoff.md
+└── fable-prompter/
 ```
 
 ## Lizenz

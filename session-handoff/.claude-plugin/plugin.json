@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "session-handoff",
+  "displayName": "Session Handoff",
+  "description": "Beendet eine Arbeitssession sauber: status.md als Dashboard (max. eine Bildschirmseite), Erledigtes fließt nach log.md, decisions.md nur bei echter Entscheidung. Die nächste Session macht nahtlos weiter.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Luis Geißelhardt",
+    "url": "https://edelsteinstrategie.de"
+  },
+  "homepage": "https://labs.edelsteinstrategie.de/session-handoff",
+  "license": "MIT"
+}

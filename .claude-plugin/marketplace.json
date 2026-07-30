@@ -36,6 +36,56 @@
         "name": "Luis Geißelhardt",
         "url": "https://edelsteinstrategie.de"
       }
+    },
+    {
+      "name": "voiceprint",
+      "source": "./voiceprint",
+      "description": "Destilliert aus 3–20 echten Schreibproben ein wiederverwendbares Stimmprofil (VOICE.md), inklusive Selbsttest und Anti-Slop-Liste.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Luis Geißelhardt",
+        "url": "https://edelsteinstrategie.de"
+      }
+    },
+    {
+      "name": "linkedin-pipeline",
+      "source": "./linkedin-pipeline",
+      "description": "Aus Rohmaterial wird ein fertiger LinkedIn-Post: Ingest → Angle → Freigabe → Draft → Freigabe. Hook-first, Faktencheck-Pflicht, Edit-Pass mit frischem Blick.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Luis Geißelhardt",
+        "url": "https://edelsteinstrategie.de"
+      }
+    },
+    {
+      "name": "jour-fixe",
+      "source": "./jour-fixe",
+      "description": "Bereitet das wiederkehrende Status-Meeting vor: Quellen ziehen, Vorwoche gegen Ist abgleichen, Slides abstimmen, nach Freigabe Deck erzeugen.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Luis Geißelhardt",
+        "url": "https://edelsteinstrategie.de"
+      }
+    },
+    {
+      "name": "session-handoff",
+      "source": "./session-handoff",
+      "description": "Beendet eine Arbeitssession sauber: status.md als Dashboard, Erledigtes nach log.md, decisions.md nur bei echter Entscheidung.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Luis Geißelhardt",
+        "url": "https://edelsteinstrategie.de"
+      }
+    },
+    {
+      "name": "fable-prompter",
+      "source": "./fable-prompter",
+      "description": "Macht aus jeder groben Idee einen fertigen, abschickbaren Prompt für Claude Fable 5 in Chat und Cowork — ohne Platzhalter.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Luis Geißelhardt",
+        "url": "https://edelsteinstrategie.de"
+      }
     }
   ]
 }
